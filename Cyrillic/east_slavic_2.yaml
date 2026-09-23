@@ -1,5 +1,6 @@
 name: East Slavic 2
 languages: ru be bg bn kk ky uk
+minimumFunctionalKeyWidth: 0.1
 rows:
   - letters: [й, ц, у, к, ["е", "5", "ё"], н, г, ш, щ, з, х]
   - letters: ф ы в а п р о л д ж э
